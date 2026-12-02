@@ -32,7 +32,7 @@ jobs:
 
       - name: Validate
         if: steps.changes.outputs.exists == 'true'
-        uses: symbioticfi/metadata-validation-scripts@da054f1f54ae340fc909378e53ac31c0cbd685df # Sepolia Base 3F support
+        uses: symbioticfi/metadata-validation-scripts@471421146c90ef71c27adecbfe8b652ceadaf541 # v1.0.1
         with:
           files: ${{ steps.changes.outputs.files }}
           issue: ${{ github.event.number }}
