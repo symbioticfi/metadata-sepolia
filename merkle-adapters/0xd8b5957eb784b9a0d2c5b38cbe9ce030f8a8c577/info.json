@@ -1,0 +1,17 @@
+{
+  "chains": [
+    {
+      "chainId": 11155111,
+      "protocols": [
+        {
+          "protocol": "tokens",
+          "ids": ["0x809e6c18bc13cc7c9f7b8000d74243baacce84d7"]
+        },
+        {
+          "protocol": "three_f_base",
+          "ids": []
+        }
+      ]
+    }
+  ]
+}
